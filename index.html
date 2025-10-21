@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    #section{
+      border:1px solid red;
+      padding: 10px 20px;
+      width: 200px;
+    }
+    .icon{
+      width: 120px;
+      height: 120px;
+      border:2px solid green;
+      border-radius: 50%;
+      position: relative;
+     
+      margin: auto;
+    }
+    .icon img{
+      width: 90px;
+      height: 90px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+    }
+    #name{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <div id="section">
+    <div class="icon">
+        <img src="./images/jacket.png" alt="">
+    </div>
+    <div id="name">
+      <h2>Jacket</h2>
+      <span>iCON</span>
+    </div>
+    
+  </div>
+</body>
+</html>

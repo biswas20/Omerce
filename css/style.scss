@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    font-size: 10px;
+    font-family: "Instrument Sans", sans-serif;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+    width: 100%;
+}
+
+#countDown{
+     padding: 5px 0px 0px 0px;
+    background-color: #2563EB;
+   
+   p{
+   font-size: 1.6rem;
+   
+   }
+}
+#navber{
+    padding: 2rem 0rem;
+   .container{
+     display: flex;
+     justify-content: space-between;
+   }
+}
+.navbar-nav{
+    .nav-item{
+        a{
+            font-size: 1.6rem;
+        }
+    }
+}
+.icon{
+    a{
+        font-size: 1.8rem;
+        color: #000;
+        margin-left: 1rem;
+    }
+}
+// banner part
+#banner{
+   padding: 8rem 0;
+}
+// All Product Part Css Start
+#all_product{
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    .product{
+        border:.2rem solid #ddd;
+        border-radius: .4rem;
+        padding: 1.6rem 1.8rem;
+        .product_img{
+        width:10.26rem;
+        height: 10.26rem;
+        background-color: #FFFBEB;
+        border-radius: 50%;
+            margin-left: 3rem;
+        display: flex;         
+      align-items: center;    
+      justify-content: center;
+   left: 50%;
+   top: 50%;
+        img{
+            width: 80%;
+             height: 80%;
+            
+            
+        }
+    }
+    .content{
+        margin-top: 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    }
+    
+}
+// All Product Part Css End

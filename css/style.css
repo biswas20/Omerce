@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+html, body {
+  font-size: 10px;
+  font-family: "Instrument Sans", sans-serif;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+}
+
+#countDown {
+  padding: 5px 0px 0px 0px;
+  background-color: #2563EB;
+}
+
+#countDown p {
+  font-size: 1.6rem;
+}
+
+#navber {
+  padding: 2rem 0rem;
+}
+
+#navber .container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.navbar-nav .nav-item a {
+  font-size: 1.6rem;
+}
+
+.icon a {
+  font-size: 1.8rem;
+  color: #000;
+  margin-left: 1rem;
+}
+
+#banner {
+  padding: 8rem 0;
+}
+
+#all_product {
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+}
+
+#all_product .product {
+  border: .2rem solid #ddd;
+  border-radius: .4rem;
+  padding: 1.6rem 1.8rem;
+}
+
+#all_product .product .product_img {
+  width: 10.26rem;
+  height: 10.26rem;
+  background-color: #FFFBEB;
+  border-radius: 50%;
+  margin-left: 3rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  left: 50%;
+  top: 50%;
+}
+
+#all_product .product .product_img img {
+  width: 80%;
+  height: 80%;
+}
+
+#all_product .product .content {
+  margin-top: 2rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+/*# sourceMappingURL=style.css.map */
